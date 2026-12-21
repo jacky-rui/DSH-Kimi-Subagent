@@ -1,0 +1,82 @@
+{
+  "name": "@local/dsh-subagent-kimi",
+  "version": "0.17.13",
+  "private": true,
+  "description": "Kimi Code subagent provider for DeepSeek Harness over the official Agent Client Protocol (ACP), with settings and a run-status panel",
+  "type": "module",
+  "scripts": {
+    "test": "node test/unit.mjs"
+  },
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/runs.js",
+    "lib/sessions.js",
+    "lib/config-options.js",
+    "lib/quota.js",
+    "lib/agent-records.js",
+    "lib/keepalive.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "license": "MIT",
+  "author": "jacky-rui",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jacky-rui/DSH-Kimi-Subagent.git"
+  },
+  "homepage": "https://github.com/jacky-rui/DSH-Kimi-Subagent#readme",
+  "bugs": {
+    "url": "https://github.com/jacky-rui/DSH-Kimi-Subagent/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "kimi",
+    "kimi-code",
+    "acp",
+    "subagent",
+    "plugin"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  },
+  "icon": "./icon.svg",
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.2.0",
+    "@deepseek-ai/dsh-brand": "0.3.0-rc.2",
+    "@deepseek-ai/dsh-subagent": "0.3.0-rc.2",
+    "@deepseek-ai/dsh-subprocess": "0.3.0-rc.2"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "~3.20.0"
+  }
+}

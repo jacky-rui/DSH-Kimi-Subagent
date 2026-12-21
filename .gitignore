@@ -1,0 +1,18 @@
+# Dependencies / build artifacts
+node_modules/
+*.tgz
+dist/
+coverage/
+
+# Local test output and scratch data
+test/scratch/
+*.tmpdir/
+*.log
+
+# Local environment / secrets
+.env
+.env.*
+
+# OS clutter
+.DS_Store
+Thumbs.db

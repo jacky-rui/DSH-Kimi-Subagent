@@ -1,0 +1,15 @@
+# 插件在 profile 中的默认装配。
+#
+# cowork 默认：Kimi 在 `default` 权限档运行，文件写入等需要授权的操作会以
+# DSH 审批卡片（user-questions 通道）询问一次。
+#
+# 会话记忆不再由全局设置决定：插件自己注册模型可见工具
+#   - `kimi_sessions`：列出 Kimi 会话与每个会话的工作概述（只读）；
+#   - `subagent_kimi`：`session` 参数接受会话 id / `latest` / 省略（新建）。
+# 因此这里不再插入 `tool-subagent-kimi` 行（否则会重复注册同名工具）。
+- insert:
+    - id: subagent-kimi
+      name: '@local/dsh-subagent-kimi'
+      config:
+        mode: default
+        permissionMode: ask
