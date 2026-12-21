@@ -31,7 +31,8 @@
     "client.js",
     "cordis.patch.yml",
     "locale/*.json",
-    "icon.svg"
+    "icon.svg",
+    "docs/screenshots/*.png"
   ],
   "license": "MIT",
   "author": "jacky-rui",

@@ -1,5 +1,13 @@
 # DSH-Kimi-Subagent
 
+[English](README.en.md) | 中文
+
+![Kimi 子代理面板](docs/screenshots/kimi-panel.png)
+
+<img src="docs/screenshots/kimi-settings.png" width="700" alt="Kimi 子代理设置">
+
+> 截图中的会话标题、提示词和对话内容已做模糊处理，以便隐藏隐私信息。
+
 > English: DeepSeek Harness plugin that delegates tasks to Kimi Code over the official Agent Client Protocol (ACP): subagent tools, session and quota queries, run observability, and keepalive.
 
 DeepSeek Harness 的 **Kimi Code subagent provider**（包名 `@local/dsh-subagent-kimi`；DSH 调用 Kimi 作为子代理），
